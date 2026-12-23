@@ -1,5 +1,22 @@
 # Changelog
 
+## [2.0.0](https://github.com/joke/zim-github-cli/compare/v1.1.1...v2.0.0) (2026-12-23)
+
+
+### ⚠ BREAKING CHANGES
+
+* the module now loads only if the tool is on PATH when the shell starts. Setups that rely on asdf with direnv, without asdf shims on PATH, no longer get completions or init scripts.
+
+### Features
+
+* remove the asdf fallback ([080ea96](https://github.com/joke/zim-github-cli/commit/080ea96dd9590a66c8e38392b4f8d4aca977bce8))
+
+
+### Bug Fixes
+
+* regenerate cached files reliably ([6e53cb5](https://github.com/joke/zim-github-cli/commit/6e53cb530a1769f191ace94b6a9a0df1d4d96f6c))
+* skip dotfiles in the zsh hooks ([21e49ad](https://github.com/joke/zim-github-cli/commit/21e49adc68c240a946a988583c7c6251b685ae88))
+
 ## [1.1.1](https://github.com/joke/zim-github-cli/compare/v1.1.0...v1.1.1) (2023-03-12)
 
 
